@@ -1,0 +1,50 @@
+public class Kitty5LupVariablesFA25
+{
+ public static void main(String[] args) 
+ {
+   String a_9 = "\t";
+   String a_10  = "\n";
+   char a=65, dash=45, und=95, comma=44;
+   char eq=61, eks=120, wav=126, pyp=124;
+   char opSq=91, cloSq=93, oPar=40, cloPar=41;
+   char slash=47, bkSlash=92, tea=116, spc=32;
+   int tabb = 0;
+   System.out.println(a_10);
+   // Your statements go in here  
+   System.out.println(a + "" + und + "" + dash + "" + und + "" + a);
+   System.out.println(slash + "" + comma + spc + comma + "" + bkSlash);
+   System.out.println(bkSlash + "" +  "" + eq + "" + tea + "" + eq + "" + slash);
+   System.out.println("" + pyp + "" + wav + "" + eks + "" + wav + "" + pyp);
+   System.out.println(pyp + "" + pyp + "" + dash + "" + pyp + "" + pyp);
+   System.out.println(opSq + "" + cloPar + "" + spc + "" + oPar + "" + cloSq);
+   System.out.println(a_9);
+   System.out.println(a + "" + und + "" + dash + "" + und + "" + a);
+   System.out.println(slash + "" + comma + spc + comma + "" + bkSlash);
+   System.out.println(bkSlash + "" +  "" + eq + "" + tea + "" + eq + "" + slash);
+   System.out.println("" + pyp + "" + wav + "" + eks + "" + wav + "" + pyp);
+   System.out.println(pyp + "" + pyp + "" + dash + "" + pyp + "" + pyp);
+   System.out.println(opSq + "" + cloPar + "" + spc + "" + oPar + "" + cloSq);
+   System.out.println(a_9);
+   System.out.println(a + "" + und + "" + dash + "" + und + "" + a);
+   System.out.println(slash + "" + comma + spc + comma + "" + bkSlash);
+   System.out.println(bkSlash + "" +  "" + eq + "" + tea + "" + eq + "" + slash);
+   System.out.println("" + pyp + "" + wav + "" + eks + "" + wav + "" + pyp);
+   System.out.println(pyp + "" + pyp + "" + dash + "" + pyp + "" + pyp);
+   System.out.println(opSq + "" + cloPar + "" + spc + "" + oPar + "" + cloSq);
+   System.out.println(a_10);
+   System.out.println(a + "" + und + "" + dash + "" + und + "" + a);
+   System.out.println(slash + "" + comma + spc + comma + "" + bkSlash);
+   System.out.println(bkSlash + "" +  "" + eq + "" + tea + "" + eq + "" + slash);
+   System.out.println("" + pyp + "" + wav + "" + eks + "" + wav + "" + pyp);
+   System.out.println(pyp + "" + pyp + "" + dash + "" + pyp + "" + pyp);
+   System.out.println(opSq + "" + cloPar + "" + spc + "" + oPar + "" + cloSq);
+   System.out.println(a_10);
+   System.out.println(a + "" + und + "" + dash + "" + und + "" + a);
+   System.out.println(slash + "" + comma + spc + comma + "" + bkSlash);
+   System.out.println(bkSlash + "" +  "" + eq + "" + tea + "" + eq + "" + slash);
+   System.out.println("" + pyp + "" + wav + "" + eks + "" + wav + "" + pyp);
+   System.out.println(pyp + "" + pyp + "" + dash + "" + pyp + "" + pyp);
+   System.out.println(opSq + "" + cloPar + "" + spc + "" + oPar + "" + cloSq);
+   System.out.println("End of Execution!" + a_10); 
+ }
+}  

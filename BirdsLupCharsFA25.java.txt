@@ -1,0 +1,26 @@
+public class BirdsLupCharsFA25
+   {
+   public static void main(String []args)
+      {
+       String a_9 = "\t";
+       String a_10  = "\n";
+       char und = '_', caret = '^', qMark = '?', apostrof = '\'';
+       char oPar = '(', cloPar = ')', vee = 'v', spc = ' ';
+       int tabb = 0; 
+       for(int x = 0; x < 5;x++)
+         {
+         if((x + 1) < 4) 
+          tabb++;
+         else
+            tabb--;
+         System.out.println("Birdie #" + (x + 1));
+         System.out.println(a_9.repeat(tabb) + Character.toString(spc).repeat(1) + und + qMark + und + a_10 +
+                            a_9.repeat(tabb) + oPar + apostrof + vee + apostrof + cloPar + a_10 +
+                            a_9.repeat(tabb) + Character.toString(oPar).repeat(2) + Character.toString(spc).repeat(1) + 
+                            Character.toString(cloPar).repeat(2) + a_10 +
+                            a_9.repeat(tabb) + Character.toString(spc).repeat(1) +
+                            caret+ spc + caret + a_10);
+      }
+         System.out.println("End of program!\n");
+        }
+   }    
